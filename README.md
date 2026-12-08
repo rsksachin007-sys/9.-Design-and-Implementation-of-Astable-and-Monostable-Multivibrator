@@ -86,6 +86,7 @@ GRAPH
 TABULATION:
 <img width="1302" height="471" alt="WhatsApp Image 2026-12-08 at 8 17 08 AM (1)" src="https://github.com/user-attachments/assets/91852afe-0434-4989-b54d-cee485627b91" />
 
+<img width="1275" height="1650" alt="image" src="https://github.com/user-attachments/assets/dca637bb-e105-4023-8a82-994ca20cdf76" />
 
   
  
