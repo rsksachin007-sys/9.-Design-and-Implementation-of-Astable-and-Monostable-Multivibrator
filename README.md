@@ -76,11 +76,15 @@ RA=7.2KΩ, RB= 3.6KΩ
 
 
   **CIRCUIT DIAGRAM**
+<img width="1600" height="864" alt="WhatsApp Image 2026-12-08 at 8 17 05 AM" src="https://github.com/user-attachments/assets/6665de5b-18f7-433d-ad3e-2d361d672c74" />
 
-<img width="1600" height="1000" alt="WhatsApp Image 2026-12-06 at 8 41 39 PM" src="https://github.com/user-attachments/assets/1979f154-8308-45ce-b605-82032bf2a823" />
+MODEL GRAPH:
+<img width="1600" height="1087" alt="WhatsApp Image 2026-12-08 at 8 17 08 AM" src="https://github.com/user-attachments/assets/9c81ab4e-870c-4539-8359-abebc4078584" />
+GRAPH
+<img width="1531" height="1600" alt="WhatsApp Image 2026-12-08 at 8 17 09 AM" src="https://github.com/user-attachments/assets/bba33ec3-f514-482e-bd78-4f223d9b4748" />
 
-  <img width="1600" height="1000" alt="WhatsApp Image 2026-12-06 at 8 41 40 PM" src="https://github.com/user-attachments/assets/b77d5a7f-a1e8-4422-a774-2cd2757f3ed7" />
-
+TABULATION:
+<img width="1302" height="471" alt="WhatsApp Image 2026-12-08 at 8 17 08 AM (1)" src="https://github.com/user-attachments/assets/91852afe-0434-4989-b54d-cee485627b91" />
 
 
   
